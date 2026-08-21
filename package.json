@@ -1,0 +1,11 @@
+{
+  "name": "vbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "xxomar58",
+  "scripts": {
+    "bench": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
